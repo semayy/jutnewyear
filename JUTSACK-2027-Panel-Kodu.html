@@ -1,0 +1,2120 @@
+<style>
+#jz-holiday,
+#jz-holiday * {
+  box-sizing: border-box;
+}
+#jz-holiday {
+  --red: #a21e2d;
+  --dark-red: #791722;
+  --cream: #f8f0df;
+  --gold: #d8b67d;
+  --chocolate: #33261e;
+  --header-space: 0px;
+  position: relative !important;
+  display: block !important;
+  clear: both !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: var(--header-space) 0 0 !important;
+  background: var(--cream);
+  overflow: hidden !important;
+  isolation: isolate;
+  visibility: visible !important;
+  opacity: 1 !important;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#jz-holiday a {
+  text-decoration: none !important;
+}
+#jz-holiday img {
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+#jz-holiday .jz-marquee {
+  position: relative !important;
+  display: flex !important;
+  align-items: center;
+  width: 100% !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  background: var(--red) !important;
+  color: #fff !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 10;
+}
+#jz-holiday .jz-marquee-track,
+#jz-holiday .jz-marquee-content {
+  display: flex !important;
+  align-items: center;
+  flex-shrink: 0;
+  width: max-content !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#jz-holiday .jz-marquee-track {
+  animation: jzMarqueeHoliday 32s linear infinite;
+  will-change: transform;
+}
+#jz-holiday .jz-marquee-item {
+  display: inline-flex !important;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0 27px !important;
+  margin: 0 !important;
+  gap: 12px;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  letter-spacing: .04em;
+  white-space: nowrap !important;
+}
+#jz-holiday .jz-star {
+  color: #fff !important;
+  font-size: 13px;
+}
+@keyframes jzMarqueeHoliday {
+  from {
+    transform: translate3d(0,0,0);
+  }
+  to {
+    transform: translate3d(-50%,0,0);
+  }
+}
+#jz-holiday .jz-marquee:hover .jz-marquee-track,
+#jz-holiday .jz-marquee:focus-within .jz-marquee-track {
+  animation-play-state: paused;
+}
+#jz-holiday .jz-hero {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  aspect-ratio: 16 / 5;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: var(--chocolate);
+  isolation: isolate;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-desktop-banner {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 0;
+  overflow: hidden;
+}
+#jz-holiday .jz-desktop-banner img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-mobile-slider {
+  display: none !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden;
+  z-index: 0;
+}
+#jz-holiday .jz-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  visibility: visible !important;
+  opacity: 0 !important;
+  transition: opacity 1.15s ease-in-out;
+}
+#jz-holiday .jz-hero-image.is-active {
+  opacity: 1 !important;
+}
+#jz-holiday .jz-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(25,12,9,.82) 0%,
+    rgba(25,12,9,.44) 30%,
+    rgba(25,12,9,.08) 65%,
+    transparent 100%
+  );
+}
+#jz-holiday .jz-hero-content {
+  position: absolute !important;
+  top: auto !important;
+  left: 20px !important;
+  right: 20px !important;
+  bottom: 9% !important;
+  z-index: 4 !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: center;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-hero-eyebrow {
+  display: inline-block !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: clamp(10px,.9vw,14px) !important;
+  font-weight: 500 !important;
+  line-height: 1.6 !important;
+  letter-spacing: .30em !important;
+  color: #ffe3b5 !important;
+  -webkit-text-fill-color: #ffe3b5 !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.8);
+}
+#jz-holiday .jz-hero-eyebrow::before,
+#jz-holiday .jz-hero-eyebrow::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 28px;
+  height: 1px;
+  margin: 0 12px;
+  background: var(--gold);
+}
+#jz-holiday .jz-hero-title {
+  display: block !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(42px,4.5vw,88px) !important;
+  font-weight: 400 !important;
+  line-height: 1.08 !important;
+  letter-spacing: .035em !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-shadow:
+    0 2px 8px rgba(0,0,0,.45),
+    0 8px 30px rgba(0,0,0,.55);
+}
+#jz-holiday .jz-hero-description {
+  display: block !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: clamp(13px,1.1vw,18px) !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  letter-spacing: .035em;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(0,0,0,.8);
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#jz-holiday .jz-hero-button,
+#jz-holiday .jz-gift-button {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 14px 30px !important;
+  margin: 5px 0 0 !important;
+  overflow: hidden !important;
+  background: var(--red) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 0 !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  letter-spacing: .12em !important;
+  text-align: center;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background .3s ease,
+        box-shadow .3s ease;
+}
+#jz-holiday .jz-hero-button::after,
+#jz-holiday .jz-gift-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255,231,186,.42),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: jzGoldLight 4s ease-in-out infinite;
+}
+#jz-holiday .jz-hero-button:hover,
+#jz-holiday .jz-gift-button:hover {
+  background: var(--dark-red) !important;
+  box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+@keyframes jzGoldLight {
+  0%,35% {
+    left: -100%;
+  }
+  70%,100% {
+    left: 160%;
+  }
+}
+#jz-holiday .jz-hero-content.jz-animate
+.jz-hero-eyebrow {
+  animation: jzFadeUp .8s ease both;
+}
+#jz-holiday .jz-hero-content.jz-animate
+.jz-hero-title {
+  animation: jzTitleReveal 1.25s
+    cubic-bezier(.16,1,.3,1) .15s both;
+}
+#jz-holiday .jz-hero-content.jz-animate
+.jz-hero-description {
+  animation: jzFadeUp .85s ease .35s both;
+}
+#jz-holiday .jz-hero-content.jz-animate
+.jz-hero-button {
+  animation: jzFadeUp .85s ease .55s both;
+}
+@keyframes jzFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes jzTitleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(.96);
+    filter: blur(4px);
+    letter-spacing: .10em;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+    letter-spacing: .035em;
+  }
+}
+#jz-holiday .jz-slider-dots {
+  position: absolute !important;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: none !important;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+#jz-holiday .jz-slider-dot {
+  position: relative;
+  appearance: none;
+  display: block !important;
+  width: 44px !important;
+  height: 32px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  cursor: pointer;
+}
+#jz-holiday .jz-slider-dot::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 7px;
+  height: 7px;
+  background: rgba(255,255,255,.6);
+  border-radius: 10px;
+  transition: width .4s,background .4s;
+}
+#jz-holiday .jz-slider-dot.is-active::after {
+  width: 28px;
+  background: #e8c58b;
+}
+#jz-holiday .jz-grid {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  align-items: stretch;
+  gap: 1px !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: var(--gold);
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-card {
+  position: relative !important;
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  aspect-ratio: 3 / 4;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: var(--chocolate);
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-media {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-image {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center top;
+  margin: 0 !important;
+  padding: 0 !important;
+  visibility: visible !important;
+}
+#jz-holiday .jz-image-dress {
+  object-position: center 15%;
+}
+#jz-holiday .jz-image-bags {
+  object-position: 58% center;
+}
+#jz-holiday .jz-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background: linear-gradient(
+    to top,
+    rgba(22,12,9,.87) 0%,
+    rgba(22,12,9,.48) 24%,
+    rgba(22,12,9,.05) 53%,
+    transparent 72%
+  );
+}
+#jz-holiday .jz-suit-1 {
+  opacity: 1 !important;
+  z-index: 0;
+}
+#jz-holiday .jz-suit-2,
+#jz-holiday .jz-suit-3,
+#jz-holiday .jz-suit-4 {
+  opacity: 0;
+  z-index: 1;
+  animation: jzSuitFade 16s linear infinite;
+}
+#jz-holiday .jz-suit-2 {
+  animation-delay: 4s;
+}
+#jz-holiday .jz-suit-3 {
+  animation-delay: 8s;
+}
+#jz-holiday .jz-suit-4 {
+  animation-delay: 12s;
+}
+@keyframes jzSuitFade {
+  0% {
+    opacity: 0;
+  }
+  5%,22% {
+    opacity: 1;
+  }
+  27%,100% {
+    opacity: 0;
+  }
+}
+#jz-holiday .jz-content {
+  position: absolute !important;
+  top: auto !important;
+  bottom: 26px !important;
+  left: 12px !important;
+  right: 12px !important;
+  z-index: 3;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: center;
+  pointer-events: none;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#jz-holiday .jz-eyebrow {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  letter-spacing: .18em !important;
+  color: #ffe3b5 !important;
+  -webkit-text-fill-color: #ffe3b5 !important;
+}
+#jz-holiday .jz-title {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(17px,1.7vw,28px) !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+  letter-spacing: .045em !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#jz-holiday .jz-description {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  max-width: 280px;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#jz-holiday .jz-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  max-width: 100%;
+  margin: 4px 0 0 !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--gold) !important;
+  background: rgba(40,20,15,.25);
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  font-size: 9px !important;
+  letter-spacing: .08em !important;
+  line-height: 1.4 !important;
+  transition: background .3s,color .3s;
+}
+#jz-holiday .jz-card:hover .jz-button,
+#jz-holiday .jz-card:focus-visible .jz-button {
+  background: var(--cream) !important;
+  color: var(--chocolate) !important;
+  -webkit-text-fill-color: var(--chocolate) !important;
+}
+#jz-holiday .jz-gift-footer {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 48px 20px !important;
+  margin: 0 !important;
+  background: var(--cream) !important;
+  border-top: 1px solid var(--gold);
+  text-align: center;
+  color: var(--chocolate);
+  overflow: hidden;
+}
+#jz-holiday .jz-gift-decoration {
+  display: block;
+  font-size: 22px;
+  letter-spacing: .35em;
+  color: var(--red);
+  animation: jzGiftGlow 3.5s ease-in-out infinite;
+}
+@keyframes jzGiftGlow {
+  0%,100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .65;
+  }
+}
+#jz-holiday .jz-gift-title {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(28px,3vw,44px) !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+  color: var(--chocolate) !important;
+  margin: 0 !important;
+}
+#jz-holiday .jz-gift-description {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.85 !important;
+  max-width: 540px;
+  color: var(--chocolate) !important;
+  margin: 0 !important;
+}
+#jz-holiday .jz-whatsapp-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+@media (min-width:1024px) {
+  #jz-holiday {
+    width: 100% !important;
+  }
+  #jz-holiday .jz-hero {
+    aspect-ratio: 16 / 5 !important;
+    min-height: 340px !important;
+    max-height: 850px !important;
+  }
+  #jz-holiday .jz-desktop-banner {
+    display: block !important;
+  }
+  #jz-holiday .jz-mobile-slider,
+  #jz-holiday .jz-slider-dots {
+    display: none !important;
+  }
+  #jz-holiday .jz-grid {
+    grid-template-columns:
+      repeat(5,minmax(0,1fr)) !important;
+  }
+  #jz-holiday .jz-card {
+    aspect-ratio: 3 / 4 !important;
+    min-height: 260px !important;
+  }
+}
+@media (min-width:1024px) and (max-width:1279px) {
+  #jz-holiday .jz-content {
+    bottom: 16px !important;
+    gap: 6px;
+    left: 8px !important;
+    right: 8px !important;
+  }
+  #jz-holiday .jz-description {
+    font-size: 10px !important;
+  }
+  #jz-holiday .jz-title {
+    font-size: 18px !important;
+  }
+  #jz-holiday .jz-button {
+    padding: 8px 9px !important;
+    font-size: 8px !important;
+  }
+}
+@media (max-width:1023px) {
+  #jz-holiday {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+  #jz-holiday .jz-marquee {
+    height: 34px !important;
+    min-height: 34px !important;
+  }
+  #jz-holiday .jz-marquee-item {
+    font-size: 11px !important;
+    padding: 0 19px !important;
+    letter-spacing: .025em !important;
+  }
+  #jz-holiday .jz-desktop-banner {
+    display: none !important;
+  }
+  #jz-holiday .jz-mobile-slider {
+    display: block !important;
+  }
+  #jz-holiday .jz-slider-dots {
+    display: flex !important;
+  }
+  #jz-holiday .jz-hero {
+    aspect-ratio: 2 / 3 !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+  #jz-holiday .jz-hero::after {
+    background: linear-gradient(
+      to top,
+      rgba(25,12,9,.94) 0%,
+      rgba(25,12,9,.72) 23%,
+      rgba(25,12,9,.20) 47%,
+      transparent 75%
+    ) !important;
+  }
+  #jz-holiday .jz-hero-content {
+    bottom: 48px !important;
+    left: 14px !important;
+    right: 14px !important;
+    gap: 10px;
+  }
+  #jz-holiday .jz-hero-title {
+    font-size: clamp(34px,9vw,60px) !important;
+    line-height: 1.12 !important;
+  }
+  #jz-holiday .jz-hero-eyebrow {
+    font-size: 10px !important;
+    letter-spacing: .16em !important;
+  }
+  #jz-holiday .jz-hero-eyebrow::before,
+  #jz-holiday .jz-hero-eyebrow::after {
+    width: 16px;
+    margin: 0 6px;
+  }
+  #jz-holiday .jz-hero-description {
+    font-size: 13px !important;
+    letter-spacing: .025em;
+  }
+  #jz-holiday .jz-hero-button {
+    min-height: 46px !important;
+    padding: 13px 24px !important;
+    font-size: 10px !important;
+    letter-spacing: .10em !important;
+  }
+}
+@media (min-width:601px) and (max-width:1023px) {
+  #jz-holiday .jz-grid {
+    grid-template-columns:
+      repeat(2,minmax(0,1fr)) !important;
+  }
+  #jz-holiday .jz-hero {
+    aspect-ratio: 4 / 3 !important;
+  }
+  #jz-holiday .jz-card:last-child {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9 !important;
+  }
+  #jz-holiday .jz-title {
+    font-size: 25px !important;
+  }
+}
+@media (max-width:600px) {
+  #jz-holiday .jz-grid {
+    grid-template-columns:
+      minmax(0,1fr) !important;
+    gap: 1px !important;
+  }
+  #jz-holiday .jz-hero-title {
+    font-size: clamp(34px,9vw,49px) !important;
+  }
+  #jz-holiday .jz-card {
+    width: 100% !important;
+    aspect-ratio: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+  #jz-holiday .jz-media {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  #jz-holiday .jz-image {
+    position: relative !important;
+    inset: auto !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+  }
+  #jz-holiday .jz-suit-2,
+  #jz-holiday .jz-suit-3,
+  #jz-holiday .jz-suit-4 {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: var(--chocolate);
+  }
+  #jz-holiday .jz-content {
+    bottom: 26px !important;
+    left: 18px !important;
+    right: 18px !important;
+    gap: 8px;
+  }
+  #jz-holiday .jz-title {
+    font-size: 26px !important;
+  }
+  #jz-holiday .jz-eyebrow {
+    font-size: 10px !important;
+  }
+  #jz-holiday .jz-description {
+    font-size: 12px !important;
+  }
+  #jz-holiday .jz-button {
+    min-height: 44px !important;
+    padding: 12px 23px !important;
+    font-size: 10px !important;
+  }
+  #jz-holiday .jz-gift-footer {
+    padding: 36px 20px !important;
+  }
+  #jz-holiday .jz-gift-description {
+    font-size: 12px !important;
+  }
+}
+#jz-holiday a:focus-visible,
+#jz-holiday button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -3px;
+}
+@media (prefers-reduced-motion:reduce) {
+  #jz-holiday *,
+  #jz-holiday *::before,
+  #jz-holiday *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  #jz-holiday .jz-suit-2,
+  #jz-holiday .jz-suit-3,
+  #jz-holiday .jz-suit-4 {
+    opacity: 0 !important;
+  }
+  #jz-holiday .jz-marquee {
+    overflow-x: auto !important;
+  }
+  #jz-holiday .jz-marquee-content[aria-hidden="true"] {
+    display: none !important;
+  }
+}
+#jz-holiday .jz-snow {
+  position: absolute !important;
+  inset: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  z-index: 3;
+  container-type: size;
+}
+#jz-holiday .jz-snow span {
+  position: absolute !important;
+  display: block !important;
+  left: var(--x);
+  top: -12px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: rgba(255,255,255,.9);
+  box-shadow: 0 0 5px rgba(255,255,255,.25);
+  animation: jzHolidaySnowfall var(--duration) linear var(--delay) infinite;
+}
+#jz-holiday .jz-snow-hero { opacity: .48; }
+#jz-holiday .jz-snow-gift { opacity: .7; z-index: 1; }
+@keyframes jzHolidaySnowfall {
+  0% { transform: translate3d(0,0,0); opacity: 0; }
+  12% { opacity: .85; }
+  86% { opacity: .75; }
+  100% { transform: translate3d(var(--drift),650px,0); opacity: 0; }
+}
+@supports (height: 100cqh) {
+  @keyframes jzHolidaySnowfall {
+    0% { transform: translate3d(0,0,0); opacity: 0; }
+    12% { opacity: .85; }
+    86% { opacity: .75; }
+    100% { transform: translate3d(var(--drift),calc(100cqh + 24px),0); opacity: 0; }
+  }
+}
+#jz-holiday .jz-gift-footer {
+  isolation: isolate;
+  padding: clamp(48px,6vw,94px) clamp(22px,5vw,72px) !important;
+  background: radial-gradient(ellipse at 50% 0%,#a82b39 0%,#8c182a 48%,#59121e 100%) !important;
+  color: var(--cream) !important;
+  border-top: 1px solid var(--gold);
+}
+#jz-holiday .jz-gift-frame {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(216,182,125,.57);
+  outline: 1px solid rgba(216,182,125,.22);
+  outline-offset: 4px;
+  pointer-events: none;
+  z-index: 2;
+}
+#jz-holiday .jz-gift-inner {
+  position: relative;
+  z-index: 4;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  max-width: 860px;
+  min-width: 0;
+  margin: 0 auto !important;
+  text-align: center;
+}
+#jz-holiday .jz-gift-decoration {
+  color: #efd29d !important;
+  font-size: clamp(24px,3vw,32px) !important;
+  line-height: 1.25;
+  letter-spacing: .35em;
+  padding-left: .35em;
+}
+#jz-holiday .jz-gift-kicker {
+  color: #efd29d !important;
+  font-size: 10px !important;
+  font-weight: 500;
+  letter-spacing: .23em;
+  line-height: 1.5;
+}
+#jz-holiday .jz-gift-title {
+  font-size: clamp(34px,4.7vw,66px) !important;
+  color: #fff4df !important;
+  -webkit-text-fill-color: #fff4df !important;
+  line-height: 1.13 !important;
+  letter-spacing: .015em;
+}
+#jz-holiday .jz-gift-description {
+  max-width: 670px;
+  font-size: clamp(14px,1.3vw,18px) !important;
+  color: #fff4df !important;
+  -webkit-text-fill-color: #fff4df !important;
+  line-height: 1.7 !important;
+  padding: 0 !important;
+  text-wrap: pretty;
+}
+#jz-holiday .jz-gift-actions {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  margin-top: 10px;
+}
+#jz-holiday .jz-gift-actions .jz-gift-button {
+  flex: 0 1 268px;
+  min-width: 0 !important;
+  min-height: 52px !important;
+  margin: 0 !important;
+  padding: 14px 16px !important;
+  font-size: 11px !important;
+  letter-spacing: .10em !important;
+  white-space: normal !important;
+  background: rgba(75,10,22,.28) !important;
+  border-color: #e2be85 !important;
+}
+#jz-holiday .jz-gift-actions .jz-gift-discover {
+  background: #f8edda !important;
+  color: #791722 !important;
+  -webkit-text-fill-color: #791722 !important;
+}
+#jz-holiday .jz-gift-actions .jz-gift-discover:hover {
+  background: #efd7ac !important;
+  color: #65121c !important;
+  -webkit-text-fill-color: #65121c !important;
+}
+#jz-holiday .jz-gift-actions .jz-gift-button:not(.jz-gift-discover):hover {
+  background: #5b1420 !important;
+}
+#jz-holiday .jz-present-icon,
+#jz-holiday .jz-gift-actions .jz-whatsapp-icon {
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px;
+  display: block !important;
+}
+#jz-holiday .jz-gift-actions a:focus-visible {
+  outline: 2px solid #fff !important;
+  outline-offset: 3px !important;
+}
+@media (max-width: 1023px) {
+  #jz-holiday { margin-right: calc(50% - 50vw) !important; }
+}
+@media (max-width: 600px) {
+  #jz-holiday .jz-gift-footer { padding: 43px 24px !important; }
+  #jz-holiday .jz-gift-frame { inset: 10px; outline-offset: 3px; }
+  #jz-holiday .jz-gift-inner { gap: 12px; }
+  #jz-holiday .jz-gift-actions { flex-direction: column; align-items: stretch; gap: 10px; max-width: 360px; }
+  #jz-holiday .jz-gift-actions .jz-gift-button { flex: 0 0 auto; width: 100% !important; min-height: 52px !important; }
+  #jz-holiday .jz-snow span:nth-child(n+11) { display: none !important; }
+  #jz-holiday .jz-hero { min-height: 420px !important; }
+}
+@media (max-width: 360px) {
+  #jz-holiday .jz-gift-footer { padding-inline: 21px !important; }
+  #jz-holiday .jz-gift-title { font-size: 32px !important; }
+  #jz-holiday .jz-gift-actions .jz-gift-button { font-size: 10px !important; letter-spacing: .06em !important; }
+  #jz-holiday .jz-hero-content { bottom: 45px !important; }
+  #jz-holiday .jz-hero-eyebrow { font-size: 9px !important; letter-spacing: .10em !important; }
+  #jz-holiday .jz-hero-eyebrow::before,
+  #jz-holiday .jz-hero-eyebrow::after { width: 10px; margin: 0 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #jz-holiday .jz-snow { display: none !important; }
+}
+#jz-holiday .jz-corporate,
+#jz-holiday .jz-corporate * { box-sizing: border-box; }
+#jz-holiday .jz-corporate {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(290px, 420px) auto;
+  align-items: center;
+  gap: clamp(18px, 3vw, 48px);
+  padding: 30px clamp(26px, 4.5vw, 70px);
+  background: radial-gradient(ellipse at 12% -20%, #a13942 0%, transparent 63%),
+        radial-gradient(ellipse at 94% 110%, #7b2932 0%, transparent 52%),
+        linear-gradient(115deg, #691b28, #40151b);
+  color: #fff9ef;
+  border-block: 1px solid #b38a67;
+}
+#jz-holiday .jz-corporate::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(237, 209, 166, .34);
+  pointer-events: none;
+  z-index: -1;
+}
+#jz-holiday .jz-corporate-snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(circle at 5% 23%, #fff8e8a0 0 1px, transparent 2px),
+        radial-gradient(circle at 95% 67%, #fff8e888 0 1px, transparent 2px),
+        radial-gradient(circle at 31% 87%, #fff8e877 0 1px, transparent 2px);
+}
+#jz-holiday .jz-corporate-snow span {
+  position: absolute;
+  top: 0;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #fff6e5;
+  opacity: .45;
+  animation: jz-corporate-snowfall var(--fall) var(--delay) linear infinite;
+}
+@keyframes jz-corporate-snowfall {
+  0% { transform: translate3d(0,-12px,0); opacity: 0; }
+  15% { opacity: .50; }
+  85% { opacity: .32; }
+  100% { transform: translate3d(var(--drift),460px,0); opacity: 0; }
+}
+#jz-holiday .jz-corporate-copy, #jz-holiday .jz-corporate-offers,
+#jz-holiday .jz-corporate-link { position: relative; z-index: 1; min-width: 0; }
+#jz-holiday .jz-corporate-kicker {
+  display: block;
+  margin: 0 0 10px;
+  color: #f3d8ab;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .22em;
+}
+#jz-holiday .jz-corporate-copy h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(24px, 2.7vw, 39px);
+  line-height: 1.12;
+  margin: 0 0 9px;
+  color: #fffaf2;
+  letter-spacing: -.035em;
+}
+#jz-holiday .jz-corporate-copy p {
+  max-width: 36ch;
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0;
+  color: #f9e7da;
+}
+#jz-holiday .jz-corporate-offers {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 8px;
+  align-items: stretch;
+  text-align: center;
+}
+#jz-holiday .jz-corporate-offer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 18px 8px;
+  min-height: 132px;
+  border: 1px solid #d4b58980;
+  background: #fff4e50a;
+  color: #f8dfb6;
+}
+#jz-holiday .jz-corporate-offer-featured {
+  background: linear-gradient(140deg, #fff4dd 0%, #f1d7ac 54%, #e8bf87 100%);
+  border: 1px solid #ffe8c7;
+  color: #691b28;
+  box-shadow: 0 6px 24px #1f080a50;
+  animation: jz-corporate-gold-glow 5.5s ease-in-out infinite;
+}
+#jz-holiday .jz-corporate-offer-featured::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset: -50% -70%;
+  transform: translateX(-100%) rotate(18deg);
+  background: linear-gradient(90deg, transparent 40%, #fffaf0a6 50%, transparent 60%);
+  animation: jz-corporate-gold-sweep 6s ease-in-out infinite;
+}
+@keyframes jz-corporate-gold-sweep {
+  0%, 32% { transform: translateX(-100%) rotate(18deg); }
+  67%, 100% { transform: translateX(100%) rotate(18deg); }
+}
+@keyframes jz-corporate-gold-glow {
+  0%, 100% { box-shadow: 0 6px 24px #1f080a50, 0 0 0 0 #f8d6a100; }
+  50% { box-shadow: 0 6px 24px #1f080a50, 0 0 22px 2px #f8d6a134; }
+}
+#jz-holiday .jz-corporate-offer strong {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(47px, 4.6vw, 68px);
+  font-weight: 400;
+  line-height: .94;
+  color: inherit;
+  letter-spacing: -.075em;
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}
+#jz-holiday .jz-corporate-offer-featured strong {
+  font-size: clamp(58px, 5.4vw, 82px);
+  color: #691b28;
+}
+#jz-holiday .jz-corporate-percent {
+  display: inline-block;
+  margin-right: .055em;
+  font-size: .62em;
+  vertical-align: .12em;
+  letter-spacing: -.04em;
+}
+#jz-holiday .jz-corporate-quantity {
+  color: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+#jz-holiday .jz-corporate-discount {
+  color: inherit;
+  font-size: 10px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: .18em;
+}
+#jz-holiday .jz-corporate-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 1px solid #f6dfb8;
+  background: transparent;
+  color: #fff4dd;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .07em;
+  text-decoration: none;
+  text-align: center;
+  transition: background .3s ease, color .3s ease;
+}
+#jz-holiday .jz-corporate-link .jz-corporate-arrow {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  color: inherit;
+  fill: none;
+  stroke: currentColor;
+  overflow: visible;
+  pointer-events: none;
+}
+#jz-holiday .jz-corporate-link:hover {
+  background: #f7e5c7;
+  color: #592029;
+}
+#jz-holiday .jz-corporate-link:focus-visible {
+  outline: 2px solid #fff7e8;
+  outline-offset: 4px;
+}
+@media (max-width: 1000px) {
+  #jz-holiday .jz-corporate {
+    grid-template-columns: minmax(0,1fr);
+    gap: 17px;
+    padding: 27px 22px;
+    text-align: center;
+  }
+  #jz-holiday .jz-corporate-copy h2 { font-size: clamp(25px, 6vw, 34px); }
+  #jz-holiday .jz-corporate-copy p { max-width: 38ch; margin-inline: auto; }
+  #jz-holiday .jz-corporate-offers { width: min(100%, 380px); justify-self: center; }
+  #jz-holiday .jz-corporate-offer { min-height: 116px; padding: 13px 6px; }
+  #jz-holiday .jz-corporate-offer strong { font-size: 52px; }
+  #jz-holiday .jz-corporate-offer-featured strong { font-size: 65px; }
+  #jz-holiday .jz-corporate-link { justify-self: center; max-width: 100%; }
+}
+@media (max-width: 340px) {
+  #jz-holiday .jz-corporate { padding-inline: 18px; }
+  #jz-holiday .jz-corporate-copy h2 { font-size: 23px; }
+  #jz-holiday .jz-corporate-offer strong { font-size: 44px; }
+  #jz-holiday .jz-corporate-offer-featured strong { font-size: 55px; }
+  #jz-holiday .jz-corporate-quantity { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #jz-holiday .jz-corporate-snow span { display: none; animation: none; }
+  #jz-holiday .jz-corporate-offer-featured,
+  #jz-holiday .jz-corporate-offer-featured::after { animation: none; }
+  #jz-holiday .jz-corporate-offer-featured::after { display: none; }
+  #jz-holiday .jz-corporate-link { transition: none; }
+}
+#jz-holiday .jz-corporate-link .jz-corporate-arrow path {
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.5;
+}
+#jz-holiday .jz-corporate-link::before,
+#jz-holiday .jz-corporate-link::after { content: none !important; }
+#jz-holiday .jz-desktop-banner picture,
+#jz-holiday .jz-mobile-slider picture {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#jz-holiday .jz-mobile-slider picture {pointer-events:none}
+#jz-holiday .jz-hero-image:not([src]) {visibility:hidden !important}
+#jz-holiday .jz-mobile-slider .jz-hero-image {object-fit:cover !important}
+#jz-holiday .jz-gift-decoration {display:flex !important;align-items:center;justify-content:center;gap:.3em;letter-spacing:0;padding-left:0}
+#jz-holiday .jz-gift-decoration svg {margin:0 !important;width:1em;height:1em;fill:none;stroke:currentColor}
+</style>
+<section id="jz-holiday"
+    aria-label="Jutsack Holiday Edit 2027">
+  <!-- =================================
+    KAYAN KIRMIZI DUYURU BANDI
+  ================================== -->
+  <div class="jz-marquee">
+    <div class="jz-marquee-track">
+      <div class="jz-marquee-content">
+        <a class="jz-marquee-item"
+         href="https://www.instagram.com/jutsack.co/"
+         target="_blank"
+         rel="noopener noreferrer">
+          <span class="jz-star">✦</span>
+          Aralık kermeslerimiz için Instagram'da bizi takip edin.
+        </a>
+        <span class="jz-marquee-item">
+          <span class="jz-star">✦</span>
+          30.000 TL üzeri alışverişlerde %20'ye varan indirim.
+        </span>
+        <a class="jz-marquee-item"
+         data-jz-whatsapp
+         href="https://jutsack.com/iletisim">
+          <span class="jz-star">✦</span>
+          Gift Box'ınız hazır mı? WhatsApp'tan bize yazın.
+        </a>
+      </div>
+      <!-- KESİNTİSİZ AKIŞ İÇİN TEKRAR -->
+      <div class="jz-marquee-content"
+        aria-hidden="true">
+        <a class="jz-marquee-item"
+         href="https://www.instagram.com/jutsack.co/"
+         target="_blank"
+         rel="noopener noreferrer"
+         tabindex="-1">
+          <span class="jz-star">✦</span>
+          Aralık kermeslerimiz için Instagram'da bizi takip edin.
+        </a>
+        <span class="jz-marquee-item">
+          <span class="jz-star">✦</span>
+          30.000 TL üzeri alışverişlerde %20'ye varan indirim.
+        </span>
+        <a class="jz-marquee-item"
+         data-jz-whatsapp
+         href="https://jutsack.com/iletisim"
+         tabindex="-1">
+          <span class="jz-star">✦</span>
+          Gift Box'ınız hazır mı? WhatsApp'tan bize yazın.
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- =================================
+    ANA YILBAŞI SLIDER
+  ================================== -->
+  <div class="jz-hero">
+    <div class="jz-snow jz-snow-hero" aria-hidden="true">
+      <span style="--x:4%;--size:2px;--duration:8s;--delay:-2s;--drift:13px"></span>
+      <span style="--x:13%;--size:4px;--duration:11s;--delay:-9s;--drift:-24px"></span>
+      <span style="--x:21%;--size:3px;--duration:14s;--delay:-1s;--drift:35px"></span>
+      <span style="--x:31%;--size:5px;--duration:17s;--delay:-8s;--drift:-13px"></span>
+      <span style="--x:40%;--size:2px;--duration:10s;--delay:-0s;--drift:24px"></span>
+      <span style="--x:49%;--size:3px;--duration:13s;--delay:-7s;--drift:-35px"></span>
+      <span style="--x:58%;--size:4px;--duration:16s;--delay:-14s;--drift:13px"></span>
+      <span style="--x:67%;--size:2px;--duration:9s;--delay:-6s;--drift:-24px"></span>
+      <span style="--x:76%;--size:5px;--duration:12s;--delay:-13s;--drift:35px"></span>
+      <span style="--x:85%;--size:3px;--duration:15s;--delay:-5s;--drift:-13px"></span>
+      <span style="--x:94%;--size:4px;--duration:8s;--delay:-12s;--drift:24px"></span>
+      <span style="--x:97%;--size:2px;--duration:11s;--delay:-4s;--drift:-35px"></span>
+    </div>
+    <!-- MASAÜSTÜNE ÖZEL YATAY GÖRSEL -->
+    <div class="jz-desktop-banner">
+      <picture>
+        <source
+          media="(min-width:1024px)"
+          srcset="https://jutsack.com/data/files/source/Sicak-Tatil-Hediyeleri-ve-Paisley-Sal-Agaci.webp" type="image/webp"
+        >
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          alt="Jutsack Holiday Edit 2027 yılbaşı hediyeleri ve Paisley şal ağacı"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </picture>
+    </div>
+    <!-- MOBİLE ÖZEL 3 GÖRSEL SLIDER -->
+    <div class="jz-mobile-slider">
+      <picture>
+        <source media="(min-width:1024px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+        <img
+          class="jz-hero-image is-active"
+          src="https://jutsack.com/data/files/source/Karli-Sokakta-JUTSACK-Hediyesi-7-1-724.webp"
+          srcset="https://jutsack.com/data/files/source/Karli-Sokakta-JUTSACK-Hediyesi-7-1-724.webp 724w, https://jutsack.com/data/files/source/Karli-Sokakta-JUTSACK-Hediyesi-7-1-1080.webp 1080w"
+          sizes="100vw"
+          width="724"
+          height="1086"
+          alt="Karlı sokakta Jutsack yılbaşı hediyeleri"
+          loading="eager"
+          fetchpriority="high"
+        >
+      </picture>
+      <picture>
+        <source media="(min-width:1024px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+        <img
+          class="jz-hero-image"
+          data-src="https://jutsack.com/data/files/source/Rustik-JUTSACK-Yilbasi-Hediye-Duzeni-8-724.webp"
+          data-srcset="https://jutsack.com/data/files/source/Rustik-JUTSACK-Yilbasi-Hediye-Duzeni-8-724.webp 724w, https://jutsack.com/data/files/source/Rustik-JUTSACK-Yilbasi-Hediye-Duzeni-8-1080.webp 1080w"
+          sizes="100vw"
+          width="724"
+          height="1273"
+          alt="Rustik Jutsack yılbaşı hediye düzeni"
+          aria-hidden="true"
+          decoding="async"
+        >
+      </picture>
+      <picture>
+        <source media="(min-width:1024px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+        <img
+          class="jz-hero-image"
+          data-src="https://jutsack.com/data/files/source/Rustik-Yilbasi-Hediye-Kutulari-2-724.webp"
+          data-srcset="https://jutsack.com/data/files/source/Rustik-Yilbasi-Hediye-Kutulari-2-724.webp 724w, https://jutsack.com/data/files/source/Rustik-Yilbasi-Hediye-Kutulari-2-1080.webp 1080w"
+          sizes="100vw"
+          width="724"
+          height="1086"
+          alt="Jutsack rustik yılbaşı hediye kutuları"
+          aria-hidden="true"
+          decoding="async"
+        >
+      </picture>
+    </div>
+    <!-- ANİMASYONLU SLIDER YAZILARI -->
+    <div class="jz-hero-content">
+      <span class="jz-hero-eyebrow">
+        JUTSACK · HOLIDAY EDIT 2027
+      </span>
+      <h1 class="jz-hero-title">
+        The Gift Edit
+      </h1>
+      <p class="jz-hero-description">
+        Sevdiklerinize zamansız hediyeler.
+      </p>
+      <a class="jz-hero-button"
+       href="https://jutsack.com/sal">
+        HEDİYELERİ KEŞFET
+      </a>
+    </div>
+    <!-- SADECE MOBİLDE SLIDER NOKTALARI -->
+    <div class="jz-slider-dots">
+      <button
+        type="button"
+        class="jz-slider-dot is-active"
+        data-slide="0"
+        aria-label="Birinci yılbaşı görseli"
+        aria-pressed="true">
+      </button>
+      <button
+        type="button"
+        class="jz-slider-dot"
+        data-slide="1"
+        aria-label="İkinci yılbaşı görseli"
+        aria-pressed="false">
+      </button>
+      <button
+        type="button"
+        class="jz-slider-dot"
+        data-slide="2"
+        aria-label="Üçüncü yılbaşı görseli"
+        aria-pressed="false">
+      </button>
+    </div>
+  </div>
+  <!-- =================================
+    KURUMSAL SATIŞ · HOLIDAY EDIT
+  ================================== -->
+  <div class="jz-corporate" aria-labelledby="jz-corporate-title">
+    <div class="jz-corporate-snow" aria-hidden="true">
+      <span style="--x:3%;--size:3px;--fall:9s;--delay:-2s;--drift:12px"></span>
+      <span style="--x:9%;--size:5px;--fall:14s;--delay:-5s;--drift:-16px"></span>
+      <span style="--x:18%;--size:2px;--fall:11s;--delay:-8s;--drift:18px"></span>
+      <span style="--x:25%;--size:3px;--fall:13s;--delay:-4s;--drift:-12px"></span>
+      <span style="--x:33%;--size:4px;--fall:10s;--delay:-7s;--drift:10px"></span>
+      <span style="--x:44%;--size:2px;--fall:15s;--delay:-13s;--drift:-16px"></span>
+      <span style="--x:53%;--size:3px;--fall:12s;--delay:-3s;--drift:20px"></span>
+      <span style="--x:61%;--size:5px;--fall:17s;--delay:-7s;--drift:-18px"></span>
+      <span style="--x:72%;--size:2px;--fall:10s;--delay:-5s;--drift:11px"></span>
+      <span style="--x:80%;--size:4px;--fall:14s;--delay:-11s;--drift:-21px"></span>
+      <span style="--x:89%;--size:3px;--fall:12s;--delay:-7s;--drift:15px"></span>
+      <span style="--x:96%;--size:5px;--fall:16s;--delay:-4s;--drift:-17px"></span>
+    </div>
+    <div class="jz-corporate-copy">
+      <span class="jz-corporate-kicker">THE ART OF GIFTING</span>
+      <h2 id="jz-corporate-title">Kurumsal &amp; Çoklu Alım</h2>
+      <p class="jz-corporate-subtitle">Yeni yıl hediyeleriniz için Jutsack şallarında özel avantajlar.</p>
+    </div>
+    <div class="jz-corporate-offers" aria-label="Jutsack şallarında sipariş adedine göre indirimler">
+      <div class="jz-corporate-offer">
+        <span class="jz-corporate-quantity">5–14 adet</span>
+        <strong><span class="jz-corporate-percent">%</span>20</strong>
+        <span class="jz-corporate-discount">İNDİRİM</span>
+      </div>
+      <div class="jz-corporate-offer jz-corporate-offer-featured">
+        <span class="jz-corporate-quantity">15 adet ve üzeri</span>
+        <strong><span class="jz-corporate-percent">%</span>35</strong>
+        <span class="jz-corporate-discount">İNDİRİM</span>
+      </div>
+    </div>
+    <a class="jz-corporate-link" href="https://jutsack.com/kurumsal_satis">
+      <span>KURUMSAL SATIŞI KEŞFET</span>
+      <svg class="jz-corporate-arrow" width="14" height="14"
+        viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+        aria-hidden="true" focusable="false">
+        <path d="M4 12L12 4M5 4H12V11"/>
+      </svg>
+    </a>
+  </div>
+  <!-- =================================
+    KOLEKSİYONLAR
+  ================================== -->
+  <div class="jz-grid"
+    id="jz-holiday-collections">
+    <!-- 1. THE SUIT EDIT -->
+    <a class="jz-card"
+     href="https://jutsack.com/the-suit-edit">
+      <div class="jz-media">
+        <img
+          class="jz-image jz-suit-1"
+          src="https://jutsack.com/data/files/source/anasayfa/jutsack-web-2.webp" width="720" height="1080"
+          alt="Jutsack The Suit Edit"
+          decoding="async"
+          loading="lazy"
+        >
+        <img
+          class="jz-image jz-suit-2"
+          src="https://jutsack.com/data/files/source/anasayfa/jutsack-web-3.webp" width="720" height="1080"
+          alt=""
+          aria-hidden="true"
+          decoding="async"
+          loading="lazy"
+        >
+        <img
+          class="jz-image jz-suit-3"
+          src="https://jutsack.com/data/files/source/anasayfa/jutsack-web-4.webp" width="720" height="1080"
+          alt=""
+          aria-hidden="true"
+          decoding="async"
+          loading="lazy"
+        >
+        <img
+          class="jz-image jz-suit-4"
+          src="https://jutsack.com/data/files/source/anasayfa/jutsack-web-5.webp" width="720" height="1080"
+          alt=""
+          aria-hidden="true"
+          decoding="async"
+          loading="lazy"
+        >
+      </div>
+      <div class="jz-content">
+        <span class="jz-eyebrow">
+          HOLIDAY EDIT
+        </span>
+        <h2 class="jz-title">
+          THE SUIT EDIT
+        </h2>
+        <p class="jz-description">
+          Yeni yılın en şık buluşmalarına.
+        </p>
+        <span class="jz-button">
+          KOLEKSİYONU KEŞFET
+        </span>
+      </div>
+    </a>
+    <!-- 2. SHIRT DRESS -->
+    <a class="jz-card"
+     href="https://jutsack.com/shirt-dress">
+      <div class="jz-media">
+        <img
+          class="jz-image jz-image-dress"
+          src="https://jutsack.com/data/files/source/anasayfa/sld2.webp" width="720" height="1080"
+          alt="Jutsack Shirt Dress koleksiyonu"
+          decoding="async"
+          loading="lazy"
+        >
+      </div>
+      <div class="jz-content">
+        <span class="jz-eyebrow">
+          FESTIVE STYLE
+        </span>
+        <h2 class="jz-title">
+          SHIRT DRESS
+        </h2>
+        <p class="jz-description">
+          Kutlamalardan günlük stile, zamansız tasarımlar.
+        </p>
+        <span class="jz-button">
+          KOLEKSİYONU KEŞFET
+        </span>
+      </div>
+    </a>
+    <!-- 3. SHAWLS -->
+    <a class="jz-card"
+     href="https://jutsack.com/sal">
+      <div class="jz-media">
+        <img
+          class="jz-image"
+          src="https://jutsack.com/data/files/source/anasayfa/caramelo-l-3471.webp" width="720" height="1080"
+          alt="Jutsack şal koleksiyonu"
+          decoding="async"
+          loading="lazy"
+        >
+      </div>
+      <div class="jz-content">
+        <span class="jz-eyebrow">
+          THE ART OF GIFTING
+        </span>
+        <h2 class="jz-title">
+          SHAWLS
+        </h2>
+        <p class="jz-description">
+          Sevdiklerinize sıcacık bir dokunuş.
+        </p>
+        <span class="jz-button">
+          ŞALLARI KEŞFET
+        </span>
+      </div>
+    </a>
+    <!-- 4. SWEATSHIRT -->
+    <a class="jz-card"
+     href="https://jutsack.com/sweatshirt">
+      <div class="jz-media">
+        <img
+          class="jz-image"
+          src="https://jutsack.com/data/files/source/anasayfa/steel-3469.webp" width="720" height="1080"
+          alt="Jutsack Sweatshirt koleksiyonu"
+          decoding="async"
+          loading="lazy"
+        >
+      </div>
+      <div class="jz-content">
+        <span class="jz-eyebrow">
+          COZY SEASON
+        </span>
+        <h2 class="jz-title">
+          SWEATSHIRT
+        </h2>
+        <p class="jz-description">
+          Kış günlerine konforlu bir eşlikçi.
+        </p>
+        <span class="jz-button">
+          KOLEKSİYONU KEŞFET
+        </span>
+      </div>
+    </a>
+    <!-- 5. BAGS -->
+    <a class="jz-card"
+     href="https://jutsack.com/cantalar">
+      <div class="jz-media">
+        <img
+          class="jz-image jz-image-bags"
+          src="https://jutsack.com/data/files/source/anasayfa/jutsack-web-1.webp" width="720" height="1080"
+          alt="Jutsack çanta koleksiyonu"
+          decoding="async"
+          loading="lazy"
+        >
+      </div>
+      <div class="jz-content">
+        <span class="jz-eyebrow">
+          GIFTS TO REMEMBER
+        </span>
+        <h2 class="jz-title">
+          BAGS
+        </h2>
+        <p class="jz-description">
+          Yeni yılın tüm yolculuklarına.
+        </p>
+        <span class="jz-button">
+          ÇANTALARI KEŞFET
+        </span>
+      </div>
+    </a>
+  </div>
+  <!-- =================================
+    KİŞİSEL GIFT BOX ALANI
+  ================================== -->
+  <div class="jz-gift-footer"
+    id="jz-holiday-gift">
+    <div class="jz-snow jz-snow-gift" aria-hidden="true">
+      <span style="--x:4%;--size:2px;--duration:8s;--delay:-2s;--drift:13px"></span>
+      <span style="--x:13%;--size:4px;--duration:11s;--delay:-9s;--drift:-24px"></span>
+      <span style="--x:21%;--size:3px;--duration:14s;--delay:-1s;--drift:35px"></span>
+      <span style="--x:31%;--size:5px;--duration:17s;--delay:-8s;--drift:-13px"></span>
+      <span style="--x:40%;--size:2px;--duration:10s;--delay:-0s;--drift:24px"></span>
+      <span style="--x:49%;--size:3px;--duration:13s;--delay:-7s;--drift:-35px"></span>
+      <span style="--x:58%;--size:4px;--duration:16s;--delay:-14s;--drift:13px"></span>
+      <span style="--x:67%;--size:2px;--duration:9s;--delay:-6s;--drift:-24px"></span>
+      <span style="--x:76%;--size:5px;--duration:12s;--delay:-13s;--drift:35px"></span>
+      <span style="--x:85%;--size:3px;--duration:15s;--delay:-5s;--drift:-13px"></span>
+      <span style="--x:94%;--size:4px;--duration:8s;--delay:-12s;--drift:24px"></span>
+      <span style="--x:97%;--size:2px;--duration:11s;--delay:-4s;--drift:-35px"></span>
+      <span style="--x:9%;--size:3px;--duration:14s;--delay:-11s;--drift:13px"></span>
+      <span style="--x:34%;--size:4px;--duration:17s;--delay:-3s;--drift:-24px"></span>
+      <span style="--x:63%;--size:2px;--duration:10s;--delay:-10s;--drift:35px"></span>
+      <span style="--x:88%;--size:3px;--duration:13s;--delay:-2s;--drift:-13px"></span>
+    </div>
+    <div class="jz-gift-frame" aria-hidden="true"></div>
+    <div class="jz-gift-inner">
+      <span class="jz-gift-decoration" aria-hidden="true">✦ <svg width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin:0 .28em 0 0">
+<path d="M12 2V22M9 4L12 7L15 4M9 20L12 17L15 20"/>
+<path transform="rotate(60 12 12)" d="M12 2V22M9 4L12 7L15 4M9 20L12 17L15 20"/>
+<path transform="rotate(120 12 12)" d="M12 2V22M9 4L12 7L15 4M9 20L12 17L15 20"/>
+</svg> ✦</span>
+      <span class="jz-gift-kicker">JUTSACK · THE ART OF GIFTING</span>
+      <h3 class="jz-gift-title">Make It Personal</h3>
+      <p class="jz-gift-description">
+        Her hediyenin bir hikâyesi vardır.
+        Yeni yılda sevdiklerinize sıcacık bir hikâye armağan edin.
+        Kendi Jutsack Gift Box'ınızı oluşturun;
+        size özel hediye seçimlerinde yardımcı olalım.
+      </p>
+      <div class="jz-gift-actions">
+        <a class="jz-gift-button jz-gift-discover"
+         href="https://jutsack.com/sal">
+          <svg class="jz-present-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="3" y="8" width="18" height="4" rx="0.5"/>
+            <path d="M5 12v9h14v-9M12 8v13M12 8H8.5A2.5 2.5 0 1 1 11 5.5L12 8Zm0 0h3.5A2.5 2.5 0 1 0 13 5.5L12 8Z"/>
+          </svg>
+          HEDİYELERİ KEŞFET
+        </a>
+      <a class="jz-gift-button"
+       data-jz-whatsapp
+       href="https://jutsack.com/iletisim">
+        <svg
+          class="jz-whatsapp-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true">
+          <path d="M17.47 14.38c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12 0C5.37 0 0 5.37 0 12c0 2.12.55 4.11 1.52 5.84L0 24l6.32-1.48A11.95 11.95 0 0 0 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm0 21.82a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.75.88.9-3.62-.24-.38A9.78 9.78 0 0 1 2.18 12 9.82 9.82 0 1 1 12 21.82z"/>
+        </svg>
+        GIFT BOX'INI OLUŞTUR
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  "use strict";
+  function initializeHoliday() {
+    var section =
+      document.getElementById("jz-holiday");
+    if (!section ||
+      section.dataset.initialized === "1") {
+      return;
+    }
+    section.dataset.initialized = "1";
+    var hero =
+      section.querySelector(".jz-hero");
+    var content =
+      section.querySelector(".jz-hero-content");
+    var slides =
+      section.querySelectorAll(".jz-hero-image");
+    var dots =
+      section.querySelectorAll(".jz-slider-dot");
+    var mobileQuery =
+      window.matchMedia("(max-width:1023px)");
+    var reduceMotion =
+      window.matchMedia(
+        "(prefers-reduced-motion:reduce)"
+      );
+    var currentSlide = 0;
+    var timer = null;
+    function loadImage(img) {
+      if (!img) {
+        return;
+      }
+      if (img.dataset.srcset) {
+        img.srcset = img.dataset.srcset;
+        img.removeAttribute("data-srcset");
+      }
+      if (img.dataset.src) {
+        img.src = img.dataset.src;
+        img.removeAttribute("data-src");
+      }
+    }
+    function loadHeroSlides() {
+      if (!mobileQuery.matches) {
+        return;
+      }
+      slides.forEach(loadImage);
+    }
+    function loadDeferred() {
+      loadHeroSlides();
+      section.querySelectorAll(
+        ".jz-suit-2,.jz-suit-3,.jz-suit-4"
+      ).forEach(loadImage);
+    }
+    function observeCards() {
+      var cards = section.querySelectorAll(
+        ".jz-image[data-src]:not(.jz-suit-2):not(.jz-suit-3):not(.jz-suit-4)"
+      );
+      if (!("IntersectionObserver" in window)) {
+        cards.forEach(loadImage);
+        return;
+      }
+      var cardObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            cardObserver.unobserve(entry.target);
+            loadImage(entry.target);
+          }
+        });
+      }, { rootMargin: "300px 0px" });
+      cards.forEach(function (img) {
+        cardObserver.observe(img);
+      });
+    }
+    /* =================================
+     YAZI ANİMASYONU
+    ================================== */
+    function animateTypography() {
+      if (!content || reduceMotion.matches) {
+        return;
+      }
+      content.classList.remove("jz-animate");
+      void content.offsetWidth;
+      content.classList.add("jz-animate");
+    }
+    /* =================================
+     MOBİL SLIDER
+    ================================== */
+    function showSlide(index) {
+      if (!slides.length) {
+        return;
+      }
+      currentSlide =
+        (index + slides.length) % slides.length;
+      loadImage(slides[currentSlide]);
+      slides.forEach(function (slide,i) {
+        var active = i === currentSlide;
+        slide.classList.toggle(
+          "is-active", active
+        );
+        slide.setAttribute(
+          "aria-hidden",
+          active ? "false" : "true"
+        );
+      });
+      dots.forEach(function (dot,i) {
+        var active = i === currentSlide;
+        dot.classList.toggle(
+          "is-active", active
+        );
+        dot.setAttribute(
+          "aria-pressed",
+          active ? "true" : "false"
+        );
+      });
+      animateTypography();
+    }
+    function stopSlider() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+    function startSlider() {
+      stopSlider();
+      /* MASAÜSTÜNDE OTOMATİK SLIDER ÇALIŞMAZ */
+      if (
+        !mobileQuery.matches ||
+        reduceMotion.matches ||
+        document.hidden ||
+        !slides.length
+      ) {
+        return;
+      }
+      timer = setInterval(function () {
+        showSlide(currentSlide + 1);
+      }, 5000);
+    }
+    /* SLIDER NOKTALARI */
+    dots.forEach(function (dot) {
+      dot.addEventListener("click",function () {
+        showSlide(Number(dot.dataset.slide));
+        startSlider();
+      });
+    });
+    /* =================================
+     MOBİL PARMAKLA KAYDIRMA
+    ================================== */
+    var touchX = 0;
+    var touchY = 0;
+    if (hero) {
+      hero.addEventListener(
+        "touchstart",
+        function (event) {
+          if (!mobileQuery.matches) {
+            return;
+          }
+          touchX =
+            event.changedTouches[0].clientX;
+          touchY =
+            event.changedTouches[0].clientY;
+        },
+        { passive:true }
+      );
+      hero.addEventListener(
+        "touchend",
+        function (event) {
+          if (!mobileQuery.matches) {
+            return;
+          }
+          var dx =
+            event.changedTouches[0].clientX -
+            touchX;
+          var dy =
+            event.changedTouches[0].clientY -
+            touchY;
+          if (
+            Math.abs(dx) > 45 &&
+            Math.abs(dx) > Math.abs(dy)
+          ) {
+            if (dx < 0) {
+              showSlide(currentSlide + 1);
+            } else {
+              showSlide(currentSlide - 1);
+            }
+            startSlider();
+          }
+        },
+        { passive:true }
+      );
+    }
+    /* EKRAN BOYUTU DEĞİŞTİĞİNDE */
+    function changeScreen() {
+      stopSlider();
+      if (mobileQuery.matches) {
+        showSlide(currentSlide);
+        startSlider();
+      } else {
+        animateTypography();
+      }
+    }
+    if (mobileQuery.addEventListener) {
+      mobileQuery.addEventListener(
+        "change", changeScreen
+      );
+      reduceMotion.addEventListener(
+        "change", changeScreen
+      );
+    } else if (mobileQuery.addListener) {
+      mobileQuery.addListener(changeScreen);
+      reduceMotion.addListener(changeScreen);
+    }
+    document.addEventListener(
+      "visibilitychange",
+      startSlider
+    );
+    /* =================================
+     WHATSAPP BAĞLANTISI
+    ================================== */
+    function findWhatsApp() {
+      var contact = document.querySelector("a.custom-whatsapp-ios[href*='api.whatsapp.com/send']");
+      if (contact && !section.contains(contact)) return contact.href;
+      var links = document.querySelectorAll(
+        'a[href*="wa.me/"],' +
+        'a[href*="api.whatsapp.com/"],' +
+        'a[href^="whatsapp:"]'
+      );
+      for (var i = 0;i < links.length;i++) {
+        if (!section.contains(links[i])) {
+          return links[i].href;
+        }
+      }
+      return null;
+    }
+    section.querySelectorAll(
+      "[data-jz-whatsapp]"
+    ).forEach(function (link) {
+      link.addEventListener(
+        "click",
+        function (event) {
+          var url = findWhatsApp();
+          if (url) {
+            event.preventDefault();
+            window.location.href = url;
+          }
+        }
+      );
+    });
+    /* =================================
+     HEADER BOŞLUĞU
+     LOGO ALTINDA 4 PX MESAFE
+    ================================== */
+    var headerSelectors = [
+      "header",
+      "#header",
+      "#Header",
+      "#site-header",
+      "#mobile-header",
+      ".header",
+      ".site-header",
+      ".main-header",
+      ".header-wrapper",
+      ".header-container",
+      ".header-main",
+      ".mobile-header",
+      ".mobileHeader",
+      ".mobile-menu-header",
+      ".sticky-header",
+      ".fixed-header",
+      "[role='banner']"
+    ].join(",");
+    function getFixedHeaderBottom() {
+      var bottom = 0;
+      document.querySelectorAll(
+        headerSelectors
+      ).forEach(function (header) {
+        if (
+          section.contains(header) ||
+          header.contains(section)
+        ) {
+          return;
+        }
+        var style =
+          window.getComputedStyle(header);
+        var rect =
+          header.getBoundingClientRect();
+        if (
+          style.display === "none" ||
+          style.visibility === "hidden" ||
+          Number(style.opacity) === 0 ||
+          rect.width < window.innerWidth * .5 ||
+          rect.height <= 0 ||
+          rect.height > 300 ||
+          rect.top > 160 ||
+          rect.bottom <= 0
+        ) {
+          return;
+        }
+        if (
+          style.position === "fixed" ||
+          style.position === "sticky"
+        ) {
+          bottom = Math.max(
+            bottom,rect.bottom
+          );
+        }
+      });
+      return bottom;
+    }
+    var frame = 0;
+    function adjustHeaderSpace() {
+      if (window.scrollY > 5) {
+        return;
+      }
+      var bottom =
+        getFixedHeaderBottom();
+      var top =
+        section.getBoundingClientRect().top;
+      var space = bottom > 0
+        ? Math.max(
+          0,
+          Math.ceil(bottom + 4 - top)
+        )
+        : 0;
+      space = Math.min(space,220);
+      var next = space + "px";
+      if (
+        section.style.getPropertyValue(
+          "--header-space"
+        ) !== next
+      ) {
+        section.style.setProperty(
+          "--header-space",next
+        );
+      }
+    }
+    function scheduleAdjustment() {
+      if (frame) {
+        cancelAnimationFrame(frame);
+      }
+      frame = requestAnimationFrame(function () {
+        frame = 0;
+        adjustHeaderSpace();
+      });
+    }
+    window.addEventListener(
+      "load",scheduleAdjustment
+    );
+    window.addEventListener(
+      "resize",scheduleAdjustment
+    );
+    window.addEventListener(
+      "orientationchange",scheduleAdjustment
+    );
+    window.addEventListener(
+      "pageshow",scheduleAdjustment
+    );
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (window.scrollY <= 5) {
+          scheduleAdjustment();
+        }
+      },
+      { passive:true }
+    );
+    if ("ResizeObserver" in window) {
+      var observer =
+        new ResizeObserver(scheduleAdjustment);
+      document.querySelectorAll(
+        headerSelectors
+      ).forEach(function (header) {
+        if (
+          !section.contains(header) &&
+          !header.contains(section)
+        ) {
+          observer.observe(header);
+        }
+      });
+    }
+    /* =================================
+     BAŞLAT
+    ================================== */
+    if (!mobileQuery.matches) {
+      observeCards();
+    }
+    if (document.readyState === "complete") {
+      if (mobileQuery.matches) {
+        observeCards();
+      }
+      setTimeout(loadDeferred, 1500);
+    } else {
+      window.addEventListener("load", function () {
+        if (mobileQuery.matches) {
+          observeCards();
+        }
+        setTimeout(loadDeferred, 1500);
+      });
+    }
+    showSlide(0);
+    startSlider();
+    scheduleAdjustment();
+    setTimeout(scheduleAdjustment,250);
+    setTimeout(scheduleAdjustment,750);
+    setTimeout(scheduleAdjustment,1500);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initializeHoliday,
+      { once:true }
+    );
+  } else {
+    initializeHoliday();
+  }
+})();
+</script>
